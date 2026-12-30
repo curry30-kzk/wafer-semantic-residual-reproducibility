@@ -74,13 +74,13 @@
     {
       "path": "README.md",
       "group": "evidence",
-      "public_sha256": "020362a4400ec604dcd6cddbb4f33028f6af3ae1c7ac9830f3145b9660195794",
-      "public_bytes": 6997,
+      "public_sha256": "2dea108db7c20361b3604055e1a7c77f092bf189e713b82c0cfb7d9cd021d291",
+      "public_bytes": 7741,
       "original_sha256": "82622f7897c0d666fd47edd5cdf26e6e0690ed15b925ae55e4f8ef8c8759ba21",
       "source_path": "README.md",
       "transformation": "Original local source identity recorded separately from current public export",
-      "previous_public_sha256": "e4f32a0412de87202a6fd434259f41f0e5aa4c463a3280bd18be203dbc2aa511",
-      "maintenance_change": "Non-scientific metadata or CFF text-transport compatibility; historical identities retained"
+      "previous_public_sha256": "020362a4400ec604dcd6cddbb4f33028f6af3ae1c7ac9830f3145b9660195794",
+      "maintenance_change": "Link to the wafer review supplement in the working tree. The v1.2.2 release remains available separately."
     },
     {
       "path": "RIGHTS.md",
@@ -27781,6 +27781,117 @@
       "group": "evidence",
       "public_sha256": "94771a8e84eab7ff51a22af2f348e636468d51b8e9fc33e8857a769f5863bb0f",
       "public_bytes": 2416
+    },
+    {
+      "path": "wafer_review/candidate_scores.csv",
+      "group": "evidence",
+      "public_sha256": "bed4090c1df30ac7330e58e3731ddaf102786b783f5577443f435e4ec71056af",
+      "public_bytes": 6762,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/capacity_curve.csv",
+      "group": "evidence",
+      "public_sha256": "e074038a52c87c2206cb4ea9010dadf3caed1f78e11f31ed60f12b0784d70dca",
+      "public_bytes": 168581,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/capacity_draws.csv",
+      "group": "evidence",
+      "public_sha256": "ed30880c81767ec8771868a635760464dbd31b84db4eadf2420ec5f2a94ab67a",
+      "public_bytes": 29831,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/capacity_lots.csv",
+      "group": "evidence",
+      "public_sha256": "dfba0f863b895b3f5f13380be3ce83f24a33b92f278acf7fd0abe6a2d76cf61b",
+      "public_bytes": 143,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/class_results.csv",
+      "group": "evidence",
+      "public_sha256": "8eb699073bc06065984b9fbeb8ae3788e86a7c1aca699851b7a7bf10c1e85632",
+      "public_bytes": 115668,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/control_draws.csv",
+      "group": "evidence",
+      "public_sha256": "a7ba9696cf3533e9ea0a17a17a7101987afc0f1c5b70ffbf3c1e71a402e222ac",
+      "public_bytes": 17571,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/holdout_by_seed.csv",
+      "group": "evidence",
+      "public_sha256": "cbe46587582715bfc6621b28e171e35940a039d844b44a66fcbab78e5e27a49a",
+      "public_bytes": 2528,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/holdout_confusion.csv",
+      "group": "evidence",
+      "public_sha256": "5c182473e8bba97955a96e4cb6508078a65e09f6869e0407ecce9be3265f049a",
+      "public_bytes": 29970,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/holdout_overall_by_draw.csv",
+      "group": "evidence",
+      "public_sha256": "93e031707e0dce3517e1bfd4e4fc818380bdaec073fd400412e69947ff5a4725",
+      "public_bytes": 8624,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/matched_controls.csv",
+      "group": "evidence",
+      "public_sha256": "4b7befbdda210b09b462e0c31ab370c9983b164de36d6e248057569ed921b20f",
+      "public_bytes": 12252,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/original_by_seed.csv",
+      "group": "evidence",
+      "public_sha256": "980800682d3f643eb8bcb16d06aa9808a96aa2f68119eca1a3bae20a98e6edcb",
+      "public_bytes": 18599,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/performance.csv",
+      "group": "evidence",
+      "public_sha256": "cf0aecbf50e289adcf93a2f7dfa2252a31d354ca30ba1f31e2c3ff772ffd3724",
+      "public_bytes": 24314,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/README.md",
+      "group": "evidence",
+      "public_sha256": "13e8491ecae84045df2fd0147fc005b9b18ff0d93e6a5d5723b0a9462a50b525",
+      "public_bytes": 4187,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/refit_comparison.csv",
+      "group": "evidence",
+      "public_sha256": "af1f08503dc70b86bf86a2f277c7e13517e2fc755547bc455b3076935037c6d9",
+      "public_bytes": 2172,
+      "source": "Wafer review supplement"
+    },
+    {
+      "path": "wafer_review/verify_results.py",
+      "group": "evidence",
+      "public_sha256": "bcda54a2a8a29d11906a593933927d03d01c72b948b84294e80e558032d7f9ec",
+      "public_bytes": 4825,
+      "source": "Wafer review supplement"
     }
-  ]
+  ],
+  "working_tree_supplement": {
+    "path": "wafer_review",
+    "base_commit": "db1c497ba3835703e1c7de4d1d534bd58738b967",
+    "scope": "Aggregate results and verification for the matched test and same-source holdout. release_version identifies the underlying software release. No original experimental files were changed.",
+    "base_manifest_sha256": "64b183634ea09a44442d2331b29d0c75f90e836e659fea33f5b4168aeb12fc4e"
+  }
 }

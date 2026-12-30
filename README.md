@@ -1,6 +1,16 @@
 # Support-driven classwise semantic residual adaptation
 
-## Reproduction materials for the final JVCIR manuscript
+## Wafer map classification and prioritized scratch review
+
+The [wafer review supplement](wafer_review/) provides aggregate results and a verification script for the matched multiview LP++ comparison, classification on the same-source holdout, and scratch retrieval at fixed review capacities. Run the following command from the repository root with Python 3.9 or later.
+
+```sh
+python wafer_review/verify_results.py
+```
+
+This supplement adds analyses of existing experiments. The [v1.2.2 release](https://github.com/curry30-kzk/wafer-semantic-residual-reproducibility/releases/tag/v1.2.2) remains the reference for the original experiments. The instructions below describe that earlier release. Its downloadable archives do not contain the new supplement.
+
+## Original reproduction materials (v1.2.2)
 
 Version **v1.2.2** (27 October 2026) is a maintenance update of v1.2.0 for
 the final manuscript v34. The scientific inputs, algorithms and numerical results
